@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space Monkey Investments Limitada</title>
+<meta name="description" content="Space Monkey Investments Limitada — a Costa Rican investment and technology holding company. Cédula jurídica 3-102-868839. San José, Costa Rica.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='3' fill='%23c9b48a'/%3E%3Ccircle cx='7' cy='9' r='1.4' fill='%23e9e5db'/%3E%3Ccircle cx='25' cy='7' r='1' fill='%23e9e5db'/%3E%3Ccircle cx='24' cy='24' r='1.4' fill='%23e9e5db'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Space Monkey Investments Limitada",
+  "legalName": "Space Monkey Investments Limitada",
+  "identifier": "3-102-868839",
+  "foundingDate": "2023-01-25",
+  "email": "myglesiasm@morayglesias.com",
+  "url": "https://spacemonkeyinvestments.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Barrio Dos Pinos, Catedral",
+    "addressLocality": "San José",
+    "addressRegion": "Provincia San José",
+    "addressCountry": "CR"
+  }
+}
+</script>
+<style>
+  :root {
+    --bg: #0b0b0e;
+    --bg-raised: #101014;
+    --ink: #e9e5db;
+    --ink-dim: #9b968a;
+    --ink-faint: #5d594f;
+    --gold: #c9b48a;
+    --rule: rgba(233, 229, 219, 0.14);
+    --rule-soft: rgba(233, 229, 219, 0.07);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", -apple-system, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--gold); color: var(--bg); }
+
+  .frame {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 0 clamp(24px, 6vw, 64px);
+  }
+
+  /* ---------- header ---------- */
+  header {
+    border-bottom: 1px solid var(--rule);
+    animation: settle 1.2s cubic-bezier(.22,1,.36,1) both;
+  }
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 28px 0;
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+  }
+  .masthead .mark { color: var(--ink); font-weight: 400; }
+  .masthead .mark span { color: var(--ink-dim); }
+  .masthead .locus { color: var(--ink-faint); letter-spacing: 0.22em; }
+  @media (max-width: 560px) { .masthead .locus { display: none; } }
+
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative;
+    padding: clamp(90px, 16vh, 170px) 0 clamp(80px, 13vh, 150px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 300;
+    font-size: clamp(2.4rem, 6.2vw, 4.6rem);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    max-width: 15ch;
+    animation: settle 1.2s .15s cubic-bezier(.22,1,.36,1) both;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .hero .lede {
+    margin-top: 40px;
+    max-width: 54ch;
+    font-size: clamp(1rem, 1.4vw, 1.125rem);
+    color: var(--ink-dim);
+    animation: settle 1.2s .3s cubic-bezier(.22,1,.36,1) both;
+  }
+  .kicker {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 34px;
+    animation: settle 1.2s .05s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  /* constellation */
+  .constellation {
+    position: absolute;
+    right: -40px;
+    top: 50%;
+    transform: translateY(-52%);
+    width: clamp(280px, 36vw, 460px);
+    opacity: 0;
+    animation: emerge 2.4s .8s ease both;
+    pointer-events: none;
+  }
+  @media (max-width: 820px) {
+    .constellation { opacity: 0; width: 300px; right: -90px; top: 30%; animation: emerge 2.4s .8s ease both; }
+  }
+  .constellation line {
+    stroke: rgba(233, 229, 219, 0.13);
+    stroke-width: 0.7;
+  }
+  .constellation circle { fill: var(--ink); }
+  .constellation .tw  { animation: twinkle 5.2s ease-in-out infinite; }
+  .constellation .tw2 { animation: twinkle 6.8s 1.6s ease-in-out infinite; }
+  .constellation .tw3 { animation: twinkle 7.9s 3.1s ease-in-out infinite; }
+  .constellation .anchor { fill: var(--gold); }
+
+  /* ---------- sections ---------- */
+  section { border-bottom: 1px solid var(--rule); }
+  .section-inner { padding: clamp(64px, 10vh, 110px) 0; }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 44px;
+  }
+
+  .cols {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 48px;
+  }
+  @media (max-width: 720px) { .cols { grid-template-columns: 1fr; gap: 28px; } }
+
+  .principle h3 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 400;
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+  }
+  .principle p { color: var(--ink-dim); font-size: 0.95rem; max-width: 46ch; }
+  .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; }
+  @media (max-width: 820px) { .principles { grid-template-columns: 1fr; gap: 36px; } }
+  .principle .num {
+    display: block;
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+  }
+
+  /* ---------- registry ---------- */
+  dl.registry { border-top: 1px solid var(--rule-soft); }
+  .registry .row {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  @media (max-width: 620px) { .registry .row { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; } }
+  .registry dt {
+    font-size: 11px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    padding-top: 4px;
+  }
+  .registry dd {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 400;
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+  .registry dd a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    transition: color .3s ease;
+  }
+  .registry dd a:hover { color: var(--gold); }
+
+  /* ---------- footer ---------- */
+  footer .section-inner { padding: 44px 0 52px; }
+  footer {
+    display: block;
+  }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--ink-faint);
+    letter-spacing: 0.06em;
+  }
+  .foot .sig {
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    color: var(--ink-dim);
+    font-size: 13px;
+  }
+
+  @keyframes settle {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes emerge {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @media (max-width: 820px) {
+    @keyframes emerge { from { opacity: 0; } to { opacity: .35; } }
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.25; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; }
+    .constellation { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="frame masthead">
+    <div class="mark">Space Monkey <span>&mdash; Investments Limitada</span></div>
+    <div class="locus">San Jos&eacute; &middot; Costa Rica &middot; 9.93&deg;N 84.08&deg;W</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="frame" style="position:relative">
+    <span class="kicker">Est. MMXXIII &middot; Sociedad de responsabilidad limitada</span>
+    <h1>Patient capital for an <em>ascendant</em> age.</h1>
+    <p class="lede">Space Monkey Investments Limitada is a Costa Rican investment and technology holding company. We hold and develop investments in software and technology, and publish our own products.</p>
+
+    <svg class="constellation" viewBox="0 0 480 520" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- field stars -->
+      <circle class="tw"  cx="40"  cy="60"  r="1.1" opacity=".5"/>
+      <circle class="tw2" cx="430" cy="40"  r="0.9" opacity=".45"/>
+      <circle class="tw3" cx="60"  cy="420" r="1.0" opacity=".4"/>
+      <circle class="tw2" cx="440" cy="470" r="1.2" opacity=".5"/>
+      <circle class="tw"  cx="250" cy="30"  r="0.8" opacity=".4"/>
+      <circle class="tw3" cx="30"  cy="250" r="0.8" opacity=".35"/>
+      <circle class="tw"  cx="460" cy="250" r="0.9" opacity=".4"/>
+      <circle class="tw2" cx="180" cy="490" r="0.9" opacity=".4"/>
+      <!-- figure: a leaping form with a long curled tail -->
+      <line x1="118" y1="172" x2="139" y2="150"/>
+      <line x1="139" y1="150" x2="163" y2="168"/>
+      <line x1="163" y1="168" x2="118" y2="172"/>
+      <line x1="163" y1="168" x2="212" y2="212"/>
+      <line x1="212" y1="212" x2="286" y2="248"/>
+      <line x1="212" y1="212" x2="176" y2="278"/>
+      <line x1="176" y1="278" x2="148" y2="330"/>
+      <line x1="286" y1="248" x2="316" y2="316"/>
+      <line x1="316" y1="316" x2="290" y2="362"/>
+      <line x1="286" y1="248" x2="352" y2="212"/>
+      <line x1="352" y1="212" x2="398" y2="162"/>
+      <line x1="398" y1="162" x2="416" y2="106"/>
+      <line x1="416" y1="106" x2="392" y2="66"/>
+      <line x1="392" y1="66" x2="352" y2="78"/>
+      <circle cx="118" cy="172" r="1.6"/>
+      <circle class="tw2" cx="139" cy="150" r="2.1"/>
+      <circle cx="163" cy="168" r="1.7"/>
+      <circle class="anchor tw" cx="212" cy="212" r="2.6"/>
+      <circle cx="176" cy="278" r="1.6"/>
+      <circle class="tw3" cx="148" cy="330" r="1.9"/>
+      <circle class="tw" cx="286" cy="248" r="2.2"/>
+      <circle cx="316" cy="316" r="1.6"/>
+      <circle class="tw2" cx="290" cy="362" r="1.8"/>
+      <circle cx="352" cy="212" r="1.5"/>
+      <circle class="tw3" cx="398" cy="162" r="1.9"/>
+      <circle cx="416" cy="106" r="1.5"/>
+      <circle class="tw" cx="392" cy="66" r="1.7"/>
+      <circle class="anchor tw2" cx="352" cy="78" r="2.2"/>
+    </svg>
+  </div>
+</div>
+
+<section>
+  <div class="frame section-inner">
+    <div class="section-label">What we do</div>
+    <div class="principles">
+      <div class="principle">
+        <span class="num">i.</span>
+        <h3>Hold</h3>
+        <p>Long-duration positions in businesses and instruments we understand, held through cycles rather than traded across them.</p>
+      </div>
+      <div class="principle">
+        <span class="num">ii.</span>
+        <h3>Develop</h3>
+        <p>Active stewardship of technology assets &mdash; software, infrastructure, and intellectual property built to compound quietly.</p>
+      </div>
+      <div class="principle">
+        <span class="num">iii.</span>
+        <h3>Publish</h3>
+        <p>Our own software products, designed and shipped under the company's name, from San Jos&eacute; to wherever they are useful.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="frame section-inner">
+    <div class="section-label">Registry</div>
+    <dl class="registry">
+      <div class="row">
+        <dt>Legal name</dt>
+        <dd>Space Monkey Investments Limitada</dd>
+      </div>
+      <div class="row">
+        <dt>C&eacute;dula jur&iacute;dica</dt>
+        <dd>3-102-868839</dd>
+      </div>
+      <div class="row">
+        <dt>Incorporated</dt>
+        <dd>25 January 2023</dd>
+      </div>
+      <div class="row">
+        <dt>Registered office</dt>
+        <dd>Barrio Dos Pinos, Catedral, Cant&oacute;n San Jos&eacute;, Provincia San Jos&eacute;, Costa Rica</dd>
+      </div>
+      <div class="row">
+        <dt>Contact</dt>
+        <dd><a href="mailto:myglesiasm@morayglesias.com">myglesiasm@morayglesias.com</a></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="frame section-inner">
+    <div class="foot">
+      <div>&copy; 2026 Space Monkey Investments Limitada. All rights reserved.</div>
+      <div class="sig">per aspera, ad astra</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
